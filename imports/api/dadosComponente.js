@@ -2,6 +2,8 @@ import React from 'react';
 import { Meteor } from 'meteor/meteor';
 import { useNavigate } from 'react-router-dom';
 import { TextField, Select, MenuItem, Button, FormControl, InputLabel, Box, Paper, Typography, Stack, Card } from '@mui/material';
+import TaskAltIcon from '@mui/icons-material/TaskAlt';
+import PersonIcon from '@mui/icons-material/Person';
 export const formatarData = (dataString) => {
       if (!dataString) return '';
       const data = new Date(dataString);
@@ -59,12 +61,12 @@ const DadosComponente = ({dados, removeTarefas, alterarStatus}) => {
   <Card className='dados' sx={{ p: 2, mb: 4 }}> 
     
     <Stack spacing={2}> 
-      
+  <TaskAltIcon sx={{ color: '#6768f2'}} />      
       <Box className='conteudo'>
-        <Typography sx={{ color: '#000000e4', fontWeight: 'bold' }}>{dados.text}</Typography>
+        <Typography sx={{ color: '#000000e4', fontWeight: 'bold' }}> {dados.text}</Typography>
       </Box>
 
-       
+      
 
 
       <Box className='descricao'>
@@ -81,7 +83,8 @@ const DadosComponente = ({dados, removeTarefas, alterarStatus}) => {
       </Box>
 
        <Box className='autor'>
-        <Typography sx={{ color: 'text.secondary', fontStyle: 'italic', fontSize: '0.8rem' }}>Autor: {dados.autor}</Typography>
+        <Typography sx={{ color: 'text.secondary', fontStyle: 'italic', fontSize: '0.8rem' }}> <PersonIcon sx={{ color: 'text.secondary', fontSize: '1rem'}} />    Autor:     
+{dados.autor}</Typography>
       </Box>
 
 
@@ -116,6 +119,7 @@ const DadosComponente = ({dados, removeTarefas, alterarStatus}) => {
       </Stack>
 ):null}
     </Stack>
+    
   </Card>
 )
 
