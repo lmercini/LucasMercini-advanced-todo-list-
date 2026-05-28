@@ -1,0 +1,87 @@
+body{
+    font-family: Arial;
+    background-color: rgb(216, 216, 216);
+    padding: 30px;
+    color: rgb(0, 0, 0);
+    background-image: url('/Img/Fundo Synergia 1920x1080.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    min-height: 200vh;
+    
+}
+.app {
+    max-width:600px;
+    margin: 0 auto;
+    background-color:#EFEFEF;
+    padding: 20px 30px;
+    border-radius: 20px;
+
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 10px;
+
+}
+p{
+    margin: 10px 0;
+}
+input{
+    box-sizing: border-box;
+}
+
+button{
+    background-color: #6768f2;
+    color: #00facb;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: 0.3s;
+
+}
+
+button:hover{
+    opacity: 1;
+}
+
+
+
+
+.add-Tarefas{
+    padding-bottom: 1.5rem;
+}
+
+/*
+
+.dados{
+    background-color: #ff0000;
+    box-shadow: #c2c2c2;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}*/
+
+input, select{
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #EFEFEF;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+
+
+
+
+
